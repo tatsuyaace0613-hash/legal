@@ -2,7 +2,7 @@
 ---
 MatteFrame Privacy Policy
 Effective date: December 10, 2026
-Developer: [Developer name: ReachQuiver]
+Developer: TATSUYA YASUMOTO
 MatteFrame is a photo border and EXIF frame app. This policy explains what information the app does and does not handle. In short: MatteFrame has no accounts, no servers of its own, no analytics, no advertising, and no tracking. Your photos are processed on your device and are never uploaded to us.
 1. Information we collect
 We do not collect any personal information. MatteFrame does not require an account or sign-up, does not include analytics or advertising SDKs, and does not track you across apps or websites.
@@ -24,5 +24,5 @@ MatteFrame does not collect personal information from anyone, including children
 8. Changes to this policy
 If this policy changes, the updated version will be posted on this page with a revised effective date. Material changes to how the app handles data will also be reflected in the app's App Store privacy information.
 9. Contact
-Questions about this policy: [Contact email: support@reachquiverco.com]
+Questions about this policy: support@reachquiverco.com
 
